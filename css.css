@@ -1,0 +1,65 @@
+body{
+
+background:url(https://wallpaperaccess.com/full/1924507.jpg) ;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+header{
+background: url(https://www.freepnglogos.com/uploads/nokia-logo-png-23.png);
+background-size: 300px;
+background-repeat: no-repeat;
+background-position: left;
+}
+
+
+
+
+.encontrar{
+
+color:rgb(0, 17, 255); 
+}
+
+.encontrar2{
+
+    color: rgb(29, 238, 238);
+
+
+}
+
+
+#Formulario input[type = "submit"]:hover{
+transition-duration: 0.5s;
+transition-timing-function: ease-in-out;
+
+transition-delay: 0.3s;
+
+background-color: rgb(7, 218, 255);
+color: rgb(255, 0, 157); }
+
+
+.menu li a{
+display: block;
+color: rgb(25, 210, 235);
+padding:20%;
+}
+
+.menu{
+display: flex;
+flex-direction: column;
+background-color: cornflowerblue;
+align-items: center;
+color: rgb(59, 81, 143);
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+padding: 0%;
+margin: 0%;
+
+}
+
+.menu li a:hover{
+
+    background-color: cyan;
+}
+
+
